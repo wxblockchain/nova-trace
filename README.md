@@ -57,7 +57,7 @@ err := ntrace.Do(ctx, "db-query", func(ctx context.Context) error {
 
 ### 4. 日志关联 Trace
 
-配合 [nova-log](https://github.com/china-wanxiang-blockchain/nova-log) 自动注入 `trace_id` 和 `span_id`：
+配合 [nova-log](https://github.com/wxblockchain/nova-log) 自动注入 `trace_id` 和 `span_id`：
 
 ```go
 ntrace.WithTrace(ctx).Info("processing request")
