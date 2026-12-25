@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	nlog "github.com/china-wanxiang-blockchain/nova-log/pkg/nlog"
+	nlog "github.com/wxblockchain/nova-log/pkg/nlog"
 	"github.com/stretchr/testify/assert"
 )
 

@@ -5,7 +5,7 @@
 ## 安装
 
 ```bash
-go get github.com/china-wanxiang-blockchain/nova-trace
+go get github.com/wxblockchain/nova-trace/pkg/ntrace@v0.1.1
 ```
 
 ## 快速开始
@@ -13,7 +13,7 @@ go get github.com/china-wanxiang-blockchain/nova-trace
 ### 1. 初始化
 
 ```go
-import ntrace "github.com/china-wanxiang-blockchain/nova-trace/pkg/ntrace"
+import ntrace "github.com/wxblockchain/nova-trace/pkg/ntrace"
 
 func main() {
     cfg := &cfg.Trace //trace配置
@@ -150,8 +150,8 @@ import (
 	"context"
 	"log"
 
-	"github.com/china-wanxiang-blockchain/nova-log/pkg/nlog"
-	ntrace "github.com/china-wanxiang-blockchain/nova-trace/pkg/ntrace"
+	"github.com/wxblockchain/nova-log/pkg/nlog"
+	ntrace "github.com/wxblockchain/nova-trace/pkg/ntrace"
 	"go.opentelemetry.io/otel/codes"
 )
 

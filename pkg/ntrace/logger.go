@@ -3,7 +3,7 @@ package ntrace
 import (
 	"context"
 
-	"github.com/china-wanxiang-blockchain/nova-log/pkg/nlog"
+	"github.com/wxblockchain/nova-log/pkg/nlog"
 
 	"go.opentelemetry.io/otel/trace"
 )
